@@ -1,0 +1,5 @@
+{
+  "name": "Property Fund Tracker",
+  "description": "Track fund sources, set-offs, repayments, and expenses for property acquisition.",
+  "requestFramePermissions": []
+}
